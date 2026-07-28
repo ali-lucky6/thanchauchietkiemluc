@@ -1,0 +1,198 @@
+<scene id="21" prev="20" title="Hắc Uyên Bạch Hoa">
+  <transition mode="eye" in="0" stop="0.5" out="3" color="#000000"></transition>
+  <cg img="CG_第一折_黑渊白花1"></cg>
+  <bg img="BGSky03"></bg>
+  <bgm id="红颜近落霞（慢哀）"></bgm>
+  <text>
+    <p>Cảm giác mệt mỏi và đau đớn ập đến cơ thể thiếu nữ như một cơn thủy triều, như thể đang nhắc nhở rằng nàng đã giành lại quyền kiểm soát cơ thể mình.[\s]</p>
+    <p>… Dù vậy, cách nhắc nhở này có phần hơi tàn khốc.</p>
+  </text>
+  <dialog chara="002">[Đau quá…]</dialog>
+  <mono>
+    <p></p>
+    <p>Miệng nàng ngập tràn vị mặn chát của máu, đắng đến mức nàng không khỏi hoài nghi nhân sinh.[\s]</p>
+    <p></p>
+    <p>Nội tạng của nàng  có bị vỡ không? </p>
+    <p>… Eo và bụng, những nơi bị kiếm chém, đột nhiên co thắt, phát ra tín hiệu đau đớn.</p>
+  </mono>
+  <mono pageend="true">
+    <p></p>
+    <p>Dẫu trong quá trình luyện tập võ thuật những chấn thương này là không thể tránh khỏi, </p>
+    <p>nhưng đây là lần đầu tiên thiếu nữ bị thương nặng đến vậy.</p>
+  </mono>
+  <mono pageend="true">
+    <p></p>
+    <p>[em italic color=#FAFAD2]Nếu đây là hương vị của thắng lợi... </p>
+    <p> thì nó quả thật cay đắng.[/em][\s]</p>
+    <p></p>
+    <p>Lý Tố Thường đắm mình trong suy nghĩ, nàng không nhịn được cười, </p>
+    <p> rồi lại nhăn mặt đau đớn.</p>
+  </mono>
+  <dialog chara="002">[Này, La Sát Nhân... Ngươi có đó không?]</dialog>
+  <text> Thiếu nữ khó nhọc cất tiếng hỏi hướng về mặt trăng trên bầu trời.</text>
+  <se id="01-68奥托脚步声"></se>
+  <text>
+    <p>Không có tiếng đáp lại, chỉ nghe thấy tiếng bước chân nhẹ nhàng.[\s]</p>
+    <p>Lộc cộc, lộc cộc.[\s]</p>
+    <p>Có người đang bước tới từ xa..</p>
+  </text>
+  <dialog chara="002">[Haha... Là ngươi đúng không?]</dialog>
+  <se looptimes="0"></se>
+  <text>
+    <p>"Lý Tố Thường hỏi.</p>
+    <p>Giọng nàng quá nhỏ, tai nàng ù đi, đến nỗi nàng không còn nghe rõ giọng nói của chính mình,"</p>
+  </text>
+  <dialog chara="002">[Là ngươi đã giúp ta sao?]</dialog>
+  <dialog chara="001">[Đừng nói gì cả]</dialog>
+  <event action="hide_ui" duration="2"></event>
+  <cg img="CG_第一折_黑渊白花空手" duration="2"></cg>
+  <delay t="2"></delay>
+  <text>La Sát Nhân, người vói đôi mắt vàng và đôi mắt xanh, quỳ một gối xuống cạnh nàng.</text>
+  <dialog chara="001">[Ngươi gặp may đấy, vết thương này không quá nghiêm trọng]</dialog>
+  <text>
+    <p>[em italic color=#FAFAD2]"Như này vẫn chưa đủ nghiêm trọng sao?"[/em]</p>
+    <p>Lý Tố Thường muốn hỏi, nhưng nàng cố kiềm lại nỗi nghi hoặc của mình. </p>
+  </text>
+  <text>Nàng bình tĩnh nằm ngửa người, thỉnh thoảng liếc nhìn tên La Sát Nhân điển trai, tò mò xem y sẽ biểu diễn trò ảo thuật gì tiếp theo.</text>
+  <event action="hide_ui" duration="3.1"></event>
+  <se id="01-69黑渊白花效果音"></se>
+  <cg img="CG_第一折_黑渊白花空手特效" duration="3"></cg>
+  <delay t="3"></delay>
+  <text>Hệt như nàng đã dự liệu: tên La Sát Nhân xòe lòng bàn tay ra, một luồng ánh sáng vàng xanh nhạt tuôn ra từ hư không, tạo thành hình một vật thể kỳ lạ.</text>
+  <event action="hide_ui" duration="3"></event>
+  <cg img="CG_第一折_黑渊白花4" duration="3"></cg>
+  <delay t="3"></delay>
+  <text>
+    <p>Từ góc nhìn của Tố Thường, vật đó trông giống như một chiếc dù giấy trắng đơn giản được trang trí bằng những hoa văn kỳ lạ. </p>
+    <p>Chiếc dù dài, có đầu hình nón và rất nhọn.</p>
+  </text>
+  <se looptimes="0"></se>
+  <dialog chara="002">[Ngươi định dùng cái đó để chọt vào người ta à?]</dialog>
+  <dialog chara="001">[Đừng nói gì cả.]</dialog>
+  <text>La Sát Nhân lặp lại.</text>
+  <cg img="CG_第一折_黑渊白花6"></cg>
+  <text>Mái tóc dài bồng bềnh che khuất đôi mắt y, Tố Thường nhìn thấy một giọt nước, không biết là mồ hôi hay nước mắt, rơi xuống từ khuôn mặt của nam nhân. [\s]Tên La Sát Nhân nắm chặt cán dù đen tuyền, ấn đầu nhọn vào vết thương trên bụng Tố Thường, rồi quay sang nói với nàng:</text>
+  <dialog chara="001">
+    <p>[Không đau, nhưng cảm giác hơi lạ...  </p>
+    <p>có lẽ sẽ hơi nhức nhức, hơi tê tê, ngươi có thể nhịn một chút và đừng cử động không?]</p>
+  </dialog>
+  <text>Tố Thường muốn gật đầu, nhưng cử động đó lại càng làm vết thương thêm đau nhói. Nàng chỉ có thể chớp mắt.</text>
+  <dialog chara="002">[...Ta tin ngươi.]</dialog>
+  <text>Chính nàng cũng không biết mình đã nói điều đó thành tiếng hay chưa.</text>
+  <event action="hide_ui" duration="2"></event>
+  <cg duration="2" img="CG_第一折_黑渊白花5"></cg>
+  <delay t="2"></delay>
+  <text>Cơn đau nhói chỗ đầu dù chạm vào người dần dần biến mất. [\s]Khi quan sát bằng kiếm tâm, Tố  biết rằng La Sát Nhân đang liên tục dồn chân khí vào chiếc .  </text>
+  <text>Rõ ràng việc này đã tiêu hao rất nhiều năng lượng của y, mồ hôi đổ như mưa trên mặt y.</text>
+  <text>
+    <p>[em italic color=#FAFAD2]"Mồ hôi của người tóc vàng có chuyển sang màu vàng không?[/em]</p>
+    <p>Lý Tố Thường cảm thấy một loạt cảm xúc lẫn lộn: ba phần xấu hổ, ba phần vui mừng, ba phần cay đắng và một phần tội lỗi đối với chính mình.</p>
+  </text>
+  <dialog chara="001">[Hàng mô phỏng quả kém hơn nhiều..."]</dialog>
+  <text>La Sát Nhân lẩm bẩm một mình.</text>
+  <dialog chara="001">[Sẽ mất thêm chút thời gian.]</dialog>
+  <dialog chara="002">[Ừm.]</dialog>
+  <text>La Sát Nhân không nói gì, Lý Tố Thường cũng giữ im lặng.</text>
+  <bgm looptimes="0"></bgm>
+  <transition mode="eye" in="1" stop="0.5" out="1" color="#000000"></transition>
+  <cg></cg>
+  <bg img="BGSky03"></bg>
+  <mono>
+    <p></p>
+    <p></p>
+    <p>Gió đêm khẽ thổi, lay động mái tóc dài vàng óng của La Sát Nhân. </p>
+  </mono>
+  <mono pageend="true">
+    <p></p>
+    <p>Mặt ta hơi ngứa vì  bị những sợi tóc cọ vào.  </p>
+    <p>Lý Tố Thường muốn nói với y điều đó, nhưng đồng thời cũng không muốn lắm.</p>
+  </mono>
+  <bg img="PureBlack"></bg>
+  <mono pageend="true">
+    <p></p>
+    <p></p>
+    <p>Nàng chỉ đơn giản là nhắm mắt lại. [\s]</p>
+    <p></p>
+    <p>Đúng như lời La Sát Nhân đã nói, nàng cảm thấy một luồng tê buốt và nhức nhối khắp cơ thể. Đó là một cảm giác kỳ lạ, nhưng nàng có thể chịu đựng được.</p>
+  </mono>
+  <bgm id="侠女之声（女抒情）"></bgm>
+  <dialog chara="002">[Haizz~]</dialog>
+  <text>Lý Tố Thường vẫn nhớ về ngày trọng đại ấy.</text>
+  <cg img="氛围_第一折_金沙帮众" duration="1"></cg>
+  <bg img="BGSky03"></bg>
+  <text>Đầu tiên, nàng đánh bại bốn tên cướp, sau đó lại trải nghiệm cảm giác làm tù nhân.</text>
+  <cg img="CG_第一折_鹰李对峙_鹰惊李伸手" duration="1"></cg>
+  <text>Nàng đã tỉ thí với một người có biệt danh là "Lão Ưng", dù sau đó giành chiến thắng một cách gian nan.</text>
+  <cg duration="1" img="CG_第一折_抢剑_鹰李"></cg>
+  <text>Mặc dù đã đả thương  thủ lĩnh băng Cát Vàng, bản thân nàng cũng bị thương nặng.</text>
+  <cg img="CG_第一折_黑渊白花6"></cg>
+  <text>Nàng cũng gặp một người ngoại quốc kỳ lạ và đã quan sát y sử dụng yêu thuật để trị thương.</text>
+  <cg></cg>
+  <text>[em italic color=#FAFAD2]Thật là một ngày dài nhỉ...[/em]</text>
+  <text>
+    <p>Sau khi bước qua ranh giới sinh tử, nàng cảm thấy như mình đã nhảy qua một vực sâu không thể vượt qua. </p>
+    <p> Nhìn lại bản thân sáng nay, dường như cả một đời người đã trôi qua.</p>
+  </text>
+  <text>
+    <p>"Thỏa mãn và trống rỗng, niềm vui và nỗi buồn. </p>
+    <p>Sự pha trộn của những cảm xúc khó tả vẫn còn đọng lại trong trái tim Lý Tố Thường.</p>
+  </text>
+  <text>
+    <p>Bất tri bất giác, cơn đau dần biến mất. [\s]</p>
+    <p>Niềm vui trưởng thành đã len lỏi vào trái tim thiếu nữ của Tố Thường.</p>
+  </text>
+  <dialog chara="002">["Này, ngươi... Ngươi không biết quy củ của Thần Châu, sau này sẽ phải trả giá đấy."]</dialog>
+  <text>Lý Tố Thường ngắm nhìn vầng trăng bạc trên trời và khẽ nói.</text>
+  <dialog chara="002">[Ở đây, khi hai người đang tỉ thí, người ngoài không được phép can thiệp.l. [\s]Nếu có người chứng kiến, họ sẽ nói rằng  đang vi phạm đạo nghĩa giang hồ, rằng ngươi là tà ma ngoại . Ngươi từ nơi khác đến, đừng tự gây khó dễ cho mình.]</dialog>
+  <dialog chara="001">[Được, ta sẽ không can thiệp và đứng nhìn ngươi bị giết vậy.]</dialog>
+  <dialog chara="002">[Hehe…]</dialog>
+  <transition mode="eye" in="1" stop="0.5" out="1" color="#000000"></transition>
+  <event action="hide_ui" duration="2"></event>
+  <cg img="CG_第一折_黑渊白花6" duration="2"></cg>
+  <delay t="2"></delay>
+  <dialog chara="002">[Cảm ơn ngươi. Ngươi không phải là một La Sát Nhân tồi tệ. Ngươi...ngươi rất tốt.]</dialog>
+  <dialog chara="001">[Ha.]</dialog>
+  <text>La Sát Nhân không nhìn nàng, hắn chỉ đơn giản là tiếp tục truyền chân khí vào chiếc dù trắng để chữa thương.</text>
+  <dialog chara="001">[Không cần cảm ơn đâu, ta cũng có chuyện muốn hỏi ngươi.]</dialog>
+  <dialog chara="002">[Hả? Chuyện gì vậy?]</dialog>
+  <text>Lòng hiếu kỳ của nàng ngay lập tức được khơi dậy.</text>
+  <dialog chara="002">[Nói đi, nói đi. Ngươi đã cứu mạng ta. Dù thế nào đi nữa, bổn cô nương cũng sẽ tận tâm tận lực.]</dialog>
+  <dialog chara="001">[Trước đây khi nói chuyện ở dưới lòng đất, ngươi nói võ công của ngươi được gọi là Thái Hư Kiếm Khí, và đó là độc môn tuyệt học của Xích Diên Tiên Nhân phải không?]</dialog>
+  <text>La Sát Nhân thờ ơ hỏi,</text>
+  <dialog chara="001">[Nàng là ai? Tại sao người đời gọi nàng là tiên nhân?"]</dialog>
+  <dialog chara="002">[Vì người đích thực là tiên nhân sở hữu diệu pháp vô biên. Nghe bảo rằng người bất lão cũng bất tử, dù đã sống hàng nghìn năm nhưng vẫn trông như một thiếu nữ.]</dialog>
+  <event action="hide_ui" duration="2.1"></event>
+  <cg img="CG_第一折_黑渊白花空手特效" duration="0.9"></cg>
+  <delay t="1"></delay>
+  <cg img="CG_第一折_黑渊白花空手" duration="0.9"></cg>
+  <text>La Sát Nhân định thần lại, chiếc dù trắng trong tay y đột nhiên tiêu tan không dấu vết.</text>
+  <dialog chara="001">[Ngươi có biết nàng ở đâu không?]</dialog>
+  <dialog chara="002">[Ta á? Ta không biết.]</dialog>
+  <text>Lý Tố Thường đắc ý cắn môi.</text>
+  <dialog chara="002">[Nhưng ngươi đã hỏi đúng người rồi. Nếu trên đời này có ai biết tung tích củaị tiên nhân, thì đó chắc chắn là sư phụ ta.</dialog>
+  <dialog chara="002">Ngươi có biết không? Xích Diên Chân Nhân chỉ thu nhận tổng cộng bảy đệ tử, trong đó có cả sư phụ và nương của ta...]</dialog>
+  <dialog chara="002">["Ồ, có chuyện gì sao? Ngươi muốn diện kiến tiên nhân à?"]</dialog>
+  <dialog chara="001">[...]</dialog>
+  <text>La Sát Nhân nhìn nàng chằm chằm, rồi đột nhiên nở một nụ cười:</text>
+  <cg img="CG_第一折_黑渊白花空手笑"></cg>
+  <dialog chara="001">[Ta muốn]</dialog>
+  <text>Chính y cũng không nhận ra rằng đây là lần đầu y cười thoải mái, tự nhiên và không gò bó đến vậy kể từ khi rời khỏi Tây Vực và lên đường đến Thần Châu.</text>
+  <text>Lý Tố Thường không hay biết gì về quá khứ hay những đau khổ của hắn, nàng chỉ biết rằng La Sát Nhân của hiện tại đang cười rất vui vẻ. [\s]Một thôi thúc bất chợt ập đến với thiếu nữ. Không suy nghĩ, mà cũng không kịp suy nghĩ, nàng nhảy bật dậy.</text>
+  <event action="hide_ui" duration="2"></event>
+  <bg img="废弃驿站"></bg>
+  <cg></cg>
+  <motion chara="002" action="show" pos="right" img="素裳-龇牙-普通-中景" duration="1"></motion>
+  <motion chara="001" action="show" pos="left" img="奥托-微笑释然-标准-中景" duration="1"></motion>
+  <delay t="1.5"></delay>
+  <dialog chara="002">[Vậy theo ta đi! Chúng ta hãy quay lại gặp sư phụ và nhờ người dẫn ngươi đi bái kiến tiên nhân!]>
+  <motion chara="001" action="img_trans" img="奥托-笑容释然-标准-中景"></motion>
+  <event action="achievement" aid="0587835ecd47f23d"></event>
+  <notification>伝記更新：「羅刹人」</notification>
+  <motion chara="001" action="hide" duration="3"></motion>
+  <motion chara="002" action="hide" duration="3"></motion>
+  <transition mode="fade" in="3" stop="0.5" out="1" color="#000000"></transition>
+  <bg img="Chapter01end"></bg>
+  <delay t="4"></delay>
+  <transition mode="fade" in="3" stop="0.5" out="0" color="#000000"></transition>
+  <event action="goto" to="22"></event>
+</scene>

@@ -1,0 +1,210 @@
+<scene id="01" prev="00" title="Dịch trạm">
+  <transition mode="fade" in="0" stop="0.5" out="3" color="#000000"></transition>
+  <bgm id="中原传说"></bgm>
+  <bg img="沙漠驿站"></bg>
+  <delay t="2"></delay>
+  <mono pageend="true">
+    <p></p>
+    <p>Đây chỉ là một dịch trạm nhỏ giữa sa mạc.</p>
+  </mono>
+  <mono inline="true">
+    <p></p>
+    <p>1400 năm trước, tộc người du mục Đích Đồ Y Khắc đã phát hiện ra một ốc đảo.</p>
+  </mono>
+  <mono pageend="true">
+    <p></p>
+    <p></p>
+    <p>Họ tạ ơn sự che chở của các vị thần và thoải mái uống dòng nước trong vắt, nhưng họ cũng không nán lại lâu.</p>
+  </mono>
+  <mono inline="true">
+    <p></p>
+    <p>300 năm sau, một đoàn lữ hành từ nước Yến đi ngang qua nơi này.</p>
+  </mono>
+  <mono inline="true">
+    <p></p>
+    <p>Đoàn lữ hành chất đầy châu báu, đồ tạo tác bằng ngọc và vải lụa, cùng với một sứ giả ngoại giao.</p>
+    <p>Người này còn quý giá hơn tất cả hàng hóa của đoàn lữ hành cộng lại, vì hắn mang sứ mệnh quan trọng là đến Tây Vực để thiết lập liên minh.</p>
+  </mono>
+  <mono pageend="true">
+    <p></p>
+    <p></p>
+    <p>Những thương nhân đã nghỉ chân ở đây trước khi khởi hành vào ngày hôm sau.</p>
+    <p>Nhưng họ đã không bao giờ rời khỏi sa mạc phía Bắc; và tung tích của họ vẫn còn là một bí ẩn.</p>
+  </mono>
+  <mono inline="true">
+    <p></p>
+    <p>740 năm trước, tộc người du mục Ban Du đã lập trại bên cạnh ốc đảo này.</p>
+    <p></p>
+    <p>Tù trưởng nói với người dân của mình:「 Nhờ nguồn nước này, người Ban Du sẽ không bao giờ phải lang thang nữa.」</p>
+  </mono>
+  <mono pageend="true">
+    <p></p>
+    <p></p>
+    <p>100 năm sau, người Hung từ phương Bắc kéo đến. Chúng càn quét các làng mạc của người Ban Du, giết chết tất cả những người già và đàn ông khỏe mạnh, rồi bắt phụ nữ cùng trẻ em đưa đến vùng đất phía Tây xa xôi.</p>
+    <p></p>
+    <p>…Ốc đảo bị người Hung bỏ lại một lần nữa bị thế giới lãng quên.</p>
+  </mono>
+  <mono pageend="true">
+    <p></p>
+    <p>Thời gian trôi đi lững lờ như những đám mây.[\s]</p>
+    <p></p>
+    <p>Các nền văn minh trỗi dậy rồi lại suy tàn, con người đến rồi đi, cuối cùng hòa mình vào dòng chảy dài của lịch sử. </p>
+  </mono>
+  <bgm looptimes="0"></bgm>
+  <transition mode="fade" in="2" stop="1" out="2" color="#000000"></transition>
+  <se id="01-11沙漠环境loop（有风沙）" looptimes="0"></se>
+  <bg img="氛围_第一折_烈阳" duration="1"></bg>
+  <delay t="1.2"></delay>
+  <bg img="氛围_第一折_烈阳" duration="3" scale="1.2" origin="80%,20%"></bg>
+  <delay t="3.2"></delay>
+  <bgm id="神秘东方"></bgm>
+  <text> Ngước lên, mặt trời rực rỡ treo cao trên bầu trời, ánh sáng chiếu rọi xuống mặt đất.</text>
+  <se id="01-12沙漠环境（无风沙）" looptimes="-1"></se>
+  <event action="hide_ui" duration="9"></event>
+  <bg img="BGDesert01" duration="3"></bg>
+  <delay t="3"></delay>
+  <bg img="BGDesert03" duration="3"></bg>
+  <delay t="3"></delay>
+  <bg img="BGDesert02" duration="3"></bg>
+  <delay t="3"></delay>
+  <event action="show_ui"></event>
+  <se id="01-12沙漠环境（无风沙）" looptimes="0"></se>
+  <text>Nhìn xung quanh, người ta thấy những lớp cồn cát nhấp nhô như những con sóng bất tận trong cái nóng ngày càng tăng.</text>
+  <event action="hide_ui" duration="2"></event>
+  <motion chara="095" action="show" pos="right" img="砂匪2-中-普通" duration="2"></motion>
+  <delay t="2"></delay>
+  <event action="show_ui"></event>
+  <se id="01-14男气声哎"></se>
+  <dialog chara="095">「........Haizz」</dialog>
+  <text>
+    <p>Cư dân hiện tại của ốc đảo đang không ngừng thở dài dưới bóng bức tường cổ.
+[\s]</p>
+    <p>Hắn đã nhìn ​​biển cát nóng bỏng, ngột ngạt này suốt ba tháng mòn.</p>
+  </text>
+  <se id="01-13男气声哎"></se>
+  <dialog chara="095">「........Haizz」</dialog>
+  <text>
+    <p>Gã đàn ông lại thở dài.</p>
+    <p>Sự hoang vu và cái nóng như thiêu đốt của sa mạc đè nặng lên tâm trí hắn.</p>
+  </text>
+  <text>
+    <p>Nhìn xung quanh, mọi thứ vẫn không thay đổi:</p>
+    <p>Mặt trời, bầu trời, cát vàng... tất cả đều đóng băng bất động.</p>
+    <p>Ngay cả không khí cũng dường như ngưng lại; không có một làn gió nào quanh người hắn.</p>
+  </text>
+  <motion chara="095" action="img_trans" img="砂匪2-中-惊慌"></motion>
+  <dialog chara="095">「Lão Vinh... ngươi ổn đấy chứ?」</dialog>
+  <motion chara="095" action="hide"></motion>
+  <transition mode="move" in="0.5" stop="0.5" out="0.5" color="#000000" direction="right" custom="default"></transition>
+  <bg img="BGDesert02"></bg>
+  <motion chara="094" action="show" pos="left" img="砂匪1-远-普通"></motion>
+  <dialog chara="094">「……」</dialog>
+  <text>Từ xa, người bạn đồng hành không trả lời, chỉ lắc đầu ra hiệu rằng không có chuyện gì.</text>
+  <text>
+    <p>Người đàn ông kia biết rất rõ tên kia chỉ đang tán gẫu để giết thời gian.
+</p>
+    <p>Nhưng giữa cái nóng như thiêu đốt của sa mạc vàng, nói chuyện là một điều xa xỉ.</p>
+  </text>
+  <text>
+    <p>Mở miệng ra có nghĩa là tiêu hao năng lượng và mất nước.</p>
+    <p>Tên lính canh của「Kim Sa Bang」không muốn hao phí sức vào chuyện đó..</p>
+  </text>
+  <motion chara="094" action="hide"></motion>
+  <transition mode="move" in="0.5" stop="0.5" out="0.5" color="#000000" direction="left" custom="default"></transition>
+  <bg img="BGDesert01"></bg>
+  <motion chara="095" action="show" pos="right" img="砂匪2-中-普通"></motion>
+  <remark>
+    <p>ㅤ</p>
+    <p>NB:</p>
+    <p>ㅤ</p>
+    <p>『*beep*』là từ chửi thề. Để tránh những hậu quả không đáng có, chúng được trình bày bằng dạng này. Bạn có thể tự điền vào phần nội dung hoặc mặc kệ chúng.</p>
+    <p>ㅤ</p>
+    <p>Vì những yếu tố như nguồn gốc, môi trường và giáo dục, nhân vật trong truyện có thể sẽ chửi thề. Dù vậy, để bảo toàn cá tính của nhân vật, một số từ này sẽ được ẩn đi trong truyện. Mong bạn thông cảm.</p>
+  </remark>
+  <dialog chara="095">「Rồi, rồi,...*beep* *beep*, ta hiểu rồi.」</dialog>
+  <text>Gã đàn ông bị từ chối, đành liếm môi chán nản.</text>
+  <text>Hắn vẫn là lính mới, chỉ vừa gia nhập 「Kim Sa Bang」 vài tháng trước, và vẫn chưa nắm vững hết quy tắc.Nếu không, hắn đã biết giá trị của nước, hiểu tầm quan trọng của việc giữ im lặng và dè dặt, và đứng bất động dựa vào bức tường cũ, ẩn mình trong bóng tối cho đến khi Bang chủ trở về trong chiến thắng.</text>
+  <motion chara="095" action="img_trans" img="砂匪2-中-微笑"></motion>
+  <remark>
+    <p>ㅤ</p>
+    <p>NB:</p>
+    <p>ㅤ</p>
+    <p>『*beep*』là từ chửi thề. Để tránh những hậu quả không đáng có, chúng được trình bày bằng dạng này. Bạn có thể tự điền vào phần nội dung hoặc mặc kệ chúng.</p>
+    <p>ㅤ</p>
+    <p>Vì những yếu tố như nguồn gốc, môi trường và giáo dục, nhân vật trong truyện có thể sẽ chửi thề. Dù vậy, để bảo toàn cá tính của nhân vật, một số từ này sẽ được ẩn đi trong truyện. Mong bạn thông cảm.</p>
+  </remark>
+  <dialog chara="095">「*Beep*, vụ này to đấy.」</dialog>
+  <text>
+    <p>Gã đàn ông chửi thề, trút hết sự bực bội.</p>
+    <p>Giọng hắn không lớn; ngay cả khi đồng bọn nghe thấy, họ cũng không hiểu hắn đang chửi cái gì.</p>
+  </text>
+  <motion chara="095" action="img_trans" img="砂匪2-中-普通"></motion>
+  <text>
+    <p>…Trong thâm tâm, hắn biết rằng Bang chủ không coi thường hắn chỉ vì hắn là người mới.</p>
+    <p>Nhiệm vụ canh gác trại luôn được luân phiên, hôm nay lại đến lượt hắn.</p>
+  </text>
+  <text>Mặc dù theo luật lệ của Kim Sa Bang, canh gác trại và đánh nhau đều được coi là có công trạng ngang nhau, và phần thưởng của hắn chắc chắn sẽ không nhỏ."</text>
+  <text>
+    <p>Nhưng—— hắn là một tên tội phạm liều lĩnh. </p>
+    <p>Hắn sinh ra để cướp bóc, trộm cắp, dọa nạt và giết người. </p>
+    <p>Cảm giác hồi hộp khi lưỡi dao lóe sáng và máu văng tung tóe chính là phần thưởng hắn xứng đáng được nhận.</p>
+  </text>
+  <text>
+    <p>[em bold color=#ff0000]Battling[/em] Hắn tin chắc vào giá trị của mình:  [em bold color=#ff0000]chiến đấu[/em] và giết chóc.[\s]</p>
+    <p>Nếu 「ác」 cũng phân biệt đúng sai, cao thấp, thì tên này là một kẻ cực hung ác đích thực.[\s]</p>
+    <p>Hắn không xấu hổ về bạo lực, ngược lại, hắn coi đó là minh chứng cho bản lĩnh của mình.</p>
+  </text>
+  <text>
+    <p>Vì vậy, khi bị loại khỏi 「phi vụ lớn」 đã được lên kế hoạch từ lâu này,</p>
+    <p> hắn cảm nhận được một sự oán giận đến nỗi nhục nhã.[\s]</p>
+    <p>Chính cơn phẫn nộ này đã khiến hắn bồn chồn và khát khao.</p>
+  </text>
+  <motion chara="095" action="hide"></motion>
+  <transition mode="eye" in="1" stop="0.5" out="1" color="#000000"></transition>
+  <bg img="PureBlack"></bg>
+  <se id="01-15喝水"></se>
+  <dialog chara="095">「Ừng ực—」</dialog>
+  <text>Gã đàn ông đang bực dọc liền giơ cao bầu nước và uống một ngụm lớn.</text>
+  <dialog chara="095">「Hả——」</dialog>
+  <bg img="氛围-1-素裳过曝-1" duration="5"></bg>
+  <event action="hide_ui" duration="4"></event>
+  <delay t="4"></delay>
+  <event action="show_ui"></event>
+  <text>Hắn khựng lại.</text>
+  <event action="hide_ui" duration="3"></event>
+  <bg img="氛围-1-素裳过曝-2" duration="3"></bg>
+  <delay t="3"></delay>
+  <event action="show_ui"></event>
+  <text>Ngay phía trước, một nữ tử đang bước về phía gã.</text>
+  <text>
+    <p>Hắn không hề hoa mắt, và thứ gã nhìn thấy cũng chẳng phải là "ảo ảnh" thường thấy ở những sa mạc phía Bắc.[\s]</p>
+    <p>Cô ta—người đang chậm rãi bước tới từ phía xa xăm của sa mạc—chắc chắn là người thật; không lẫn đi đâu được.</p>
+  </text>
+  <dialog chara="095">「Lão, lão Vinh—!」</dialog>
+  <text>
+    <p>Tiếng hét thốt ra khỏi miệng hắn, rồi nhanh chóng tan biến vào hư không.</p>
+    <p>Không hề hay biết, gã đàn ông đó đã phạm trọng tội của Kim Sa Bang.</p>
+  </text>
+  <text>
+    <p>Hoảng loạn là tội thứ nhất.</p>
+    <p>Hành động hấp tấp là lỗi thứ hai.</p>
+    <p>Thành viên lâu năm của Kim Sa Bang sẽ không bao giờ phản ứng hoảng sợ đến vậy. Nhưng sự nghi hoặc đã bắt đầu len lỏi vào tâm trí gã đàn ông.</p>
+  </text>
+  <text>
+    <p>Kim Sa Bang, vốn hoành hành khắp sa mạc phía Bắc mà không bị trừng trị,</p>
+    <p>chưa từng gặp một nữ khách nào ghé qua mà không được báo trước.</p>
+  </text>
+  <text>「Nữ tử này là ai?」</text>
+  <text>「Cô ta điên à? Đây là địa phận của「Kim Bang Sa」!」</text>
+  <text>「Kẻ nào dám tìm bọn ta gây rối? Kẻ nào lại dám khiêu khích「Kim Bang Sa」?」</text>
+  <text>…Những nghi ngờ ập đến, lóe lên trong tâm trí hắn như tia chớp, cuối cùng hội tụ thành một câu hỏi.</text>
+  <event action="hide_ui" duration="3"></event>
+  <se id="01-17女孩沙漠行走loop" looptimes="-1"></se>
+  <bg img="氛围-1-素裳过曝-3" duration="3"></bg>
+  <delay t="3"></delay>
+  <event action="show_ui"></event>
+  <dialog chara="095">「Nữ tử này...là ai?」</dialog>
+  <bgm looptimes="0"></bgm>
+  <transition mode="fade" in="3" stop="2" out="0" color="#000000"></transition>
+  <event action="goto" to="02"></event>
+</scene>

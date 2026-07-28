@@ -1,0 +1,399 @@
+<scene id="00" title="Lời mở đầu" root="true">
+  <mono pageend="true">
+    <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>Trong bóng tối vô tận, tiên nhân đã chết bỗng tỉnh lại.</p>
+  </mono>
+  <se id="01-01白光转场"></se>
+  <delay t="0.15"></delay>
+  <transition in="1" stop="0.5" out="1.5" color="#ffffff" mode="fade"></transition>
+  <mono>
+    <p></p>
+    <p>Ban đầu, ý thức sơ khai cũng tựa như sự ra đời của thế giới, [\s]</p>
+    <p>chỉ là một điểm sáng nhỏ trong khoảng không bao la.</p>
+  </mono>
+  <se id="01-01恢复意识" looptimes="-1"></se>
+  <bg img="BGIntel1" duration="3"></bg>
+  <mono>
+    <p></p>
+    <p>Khả năng của 『nó』vẫn còn rất hạn chế, [\s] nó không thể nhận tín hiệu từ các giác quan, cũng như không thể đưa ra các mệnh lệnh cần thiết cho hệ thần kinh. </p>
+  </mono>
+  <bg img="BGIntel3" duration="5"></bg>
+  <mono pageend="true">
+    <p></p>
+    <p>Giữa sự hỗn loạn, một ý thức yếu ớt, tuân theo bản năng cổ xưa, [\s]</p>
+    <p>tồn tại một cách mù quáng nhưng kiên định, đang nảy mầm. </p>
+  </mono>
+  <delay t="0.2"></delay>
+  <mono pageend="true">
+    <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>Nó vẫn chưa nhận ra mình đã chết.[\s]</p>
+    <p>Nàng từ chối thừa nhận cái chết của chính mình.</p>
+  </mono>
+  <se id="01-01恢复意识" looptimes="0"></se>
+  <transition in="2" stop="0" out="0" color="#ffffff" mode="dissolve"></transition>
+  <transition mode="fade" in="0" stop="0.2" out="1.5" color="#FFFFFF"></transition>
+  <bg img="PureBlack"></bg>
+  <mono pageend="true">
+    <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>Xét theo lẽ thường mà nói, tiên nhân quả thực đã chết.</p>
+  </mono>
+  <event action="hide_ui"></event>
+  <cg img="CG_第一折_赤鸢碎片1"></cg>
+  <delay t="0.5"></delay>
+  <event action="show_ui"></event>
+  <mono>"Chân phải của nàng bị gãy ở mắt cá."</mono>
+  <event action="hide_ui"></event>
+  <cg img="CG_第一折_赤鸢碎片2"></cg>
+  <delay t="0.5"></delay>
+  <event action="show_ui"></event>
+  <mono>Gân và tĩnh mạch tay đều bị phế.</mono>
+  <event action="hide_ui"></event>
+  <cg img="CG_第一折_赤鸢碎片3"></cg>
+  <delay t="0.5"></delay>
+  <event action="show_ui"></event>
+  <mono>Tất cả cơ quan nội tạng của nàng đều bị hủy hoại.</mono>
+  <event action="hide_ui"></event>
+  <cg img="CG_第一折_赤鸢碎片4"></cg>
+  <delay t="0.5"></delay>
+  <event action="show_ui"></event>
+  <mono>
+    <p></p>
+    <p>Phần tim là bị thương nặng nhất, hơn mười chỗ bị tàn phá. </p>
+  </mono>
+  <cg duration="0.5"></cg>
+  <mono pageend="true">
+    <p></p>
+    <p>Dẫu vậy vết thương chí mạng nhất nằm ở đầu.</p>
+  </mono>
+  <transition in="0.6" stop="0" out="0" color="#8b0000" mode="dissolve"></transition>
+  <transition mode="fade" in="0" stop="0.2" out="0.15" color="#8b0000"></transition>
+  <se id="01-02大剑命中"></se>
+  <motion chara="-4" action="shake" duration="0.1" range="80" direction="horizontal"></motion>
+  <bg img="BGBlood1"></bg>
+  <mono>Vết thương này do kiếm gây ra.</mono>
+  <mono inline="true">
+    <p></p>
+    <p>Thanh kiếm đâm xuyên trán, </p>
+  </mono>
+  <mono inline="true"> phá hủy não bộ,</mono>
+  <mono> rồi xuyên qua hộp sọ.</mono>
+  <mono>Đối với một người bình thường, bất kỳ vết thương nào trong số này cũng đủ để giết chết họ.</mono>
+  <mono pageend="true">
+    <p></p>
+    <p>Nhưng 「tiên nhân」 nào phải người bình thường.</p>
+  </mono>
+  <transition mode="eye" in="2" stop="0" out="2" color="#000000"></transition>
+  <se id="01-03野外小屋loop" looptimes="-1"></se>
+  <cg img="CG_第一折_赤鸢沉睡" duration="0" origin="15%,0%" scale="2"></cg>
+  <delay t="2.2"></delay>
+  <bg></bg>
+  <event action="show_ui"></event>
+  <mono pageend="true">Tiên nhân bất tử bất diệt.</mono>
+  <event action="show_ui"></event>
+  <mono>
+    <p>Thân xác này nghìn năm bất tử.[\s]</p>
+    <p> Linh hồn này vạn năm bất diệt.[\s]</p>
+    <p></p>
+    <p>Tiên nhân độc nhất vô nhị ở Thần Châu [\s]</p>
+    <p>hoàn toàn đảo ngược quy luật tồn vong.</p>
+  </mono>
+  <mono pageend="true">
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>Thi thể bị cắt xẻo đang yên bình nằm trong căn phòng đá, từng là một tồn tại như vậy đấy.</p>
+  </mono>
+  <mono>Và thế là,</mono>
+  <event action="show_ui"></event>
+  <se id="01-03野外小屋loop" looptimes="0"></se>
+  <se id="01-04痊愈loop" looptimes="-1"></se>
+  <cg img="CG_第一折_赤鸢沉睡" duration="8" scale="1" origin="15%,0%"></cg>
+  <event action="show_ui"></event>
+  <mono pageend="true">
+    <p></p>
+    <p>bắt đầu từ một tế bào thần kinh riêng lẻ,[\s]</p>
+    <p>Não và cơ thể của tiên nhân bắt đầu một quá trình tu sửa dài dằng dặc..</p>
+  </mono>
+  <event action="show_ui"></event>
+  <delay t="7"></delay>
+  <mono pageend="true">Hấp thu  từng chút chân khí từ môi trường xung quanh,</mono>
+  <event action="hide_ui" duration="2"></event>
+  <cg img="CG_第一折_赤鸢沉睡2" duration="2"></cg>
+  <delay t="2"></delay>
+  <event action="show_ui"></event>
+  <se id="01-05痊愈"></se>
+  <mono>
+    <p></p>
+    <p>chữa lành làn da nứt nẻ,</p>
+  </mono>
+  <event action="hide_ui" duration="2"></event>
+  <cg img="CG_第一折_赤鸢沉睡3" duration="2"></cg>
+  <delay t="2"></delay>
+  <se id="01-06痊愈"></se>
+  <mono>
+    <p></p>
+    <p>nối lại những chiếc xương gãy,</p>
+  </mono>
+  <event action="hide_ui" duration="2"></event>
+  <cg img="CG_第一折_赤鸢沉睡4" duration="2"></cg>
+  <delay t="2"></delay>
+  <se id="01-07痊愈"></se>
+  <mono>
+    <p></p>
+    <p>phục hồi những cơ bắp bị tổn thương.</p>
+  </mono>
+  <event action="hide_ui" duration="2"></event>
+  <cg img="CG_第一折_赤鸢沉睡5" duration="2"></cg>
+  <delay t="2"></delay>
+  <event action="show_ui"></event>
+  <se id="01-05痊愈"></se>
+  <mono pageend="true">
+    <p></p>
+    <p>chữa lành phần nội tạng bị phá hủy…</p>
+  </mono>
+  <delay t="2"></delay>
+  <transition in="3" stop="0.5" out="0" color="#ffffff" mode="halo"></transition>
+  <se id="01-04痊愈loop" looptimes="0"></se>
+  <cg></cg>
+  <transition in="0" stop="0" out="1" color="#ffffff" mode="fade"></transition>
+  <bgm id="千年之羽"></bgm>
+  <bg img="PureBlack"></bg>
+  <mono pageend="true">
+    <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>Dần dần,『ý thức』của tiên nhân bắt đầu đạt được tri giác. </p>
+  </mono>
+  <transition mode="move" in="1" stop="0.5" out="0.5" color="#000000" direction="left" custom="thick"></transition>
+  <letterbox action="show_letterbox" height="400" duration="0"></letterbox>
+  <se id="01-03野外小屋loop" looptimes="-1"></se>
+  <bg img="BGSky00"></bg>
+  <mono> Nàng nhìn thấy những vệt sáng và tối đan xen qua ô cửa sổ nhỏ của căn phòng đá,  từ đông sang tây rồi lại từ tây sang đông. </mono>
+  <letterbox action="show_letterbox" height="300" duration="1"></letterbox>
+  <bg img="BGSky01"></bg>
+  <mono>
+    <p></p>
+    <p>Nàng ngửi thấy mùi hôi thối của kiến ​​và côn trùng đang phân hủy hòa lẫn với mùi mục rữa của cây khô héo còn vương vấn mãi trong căn phòng.</p>
+  </mono>
+  <letterbox action="show_letterbox" height="200" duration="1"></letterbox>
+  <bg img="BGSky02"></bg>
+  <mono>
+    <p></p>
+    <p>Nàng nghe thấy tiếng lá rơi xuống đất khi mùa hè nhường chỗ cho mùa thu, và cảm nhận được sự lay động nhẹ nhàng của những cành cây ôm lấy  bông tuyết. </p>
+  </mono>
+  <letterbox action="show_letterbox" duration="1" height="100"></letterbox>
+  <bg img="BGSky04"></bg>
+  <mono pageend="true">
+    <p>Nàng cũng cảm thấy đau đớn,[\s]nhức nhối, [\s]tê liệt,[\s]sưng tấy,[\s] ngứa ngáy... [\s]</p>
+    <p> Một nỗi đau âm ỉ, dai dẳng khắp cơ thể.</p>
+    <p>Hàng ngàn khổ nạn giáng xuống, hàng trăm nỗi thống khổ hành hạ. Sự giày vò của nàng dường như không có hồi kết.</p>
+  </mono>
+  <se id="01-03野外小屋loop" looptimes="0"></se>
+  <letterbox action="hide_letterbox" duration="0"></letterbox>
+  <bg img="PureBlack" duration="3"></bg>
+  <mono>
+    <p></p>
+    <p>…Sửa chữa không ngừng, [\s] nỗi đau không dứt.</p>
+  </mono>
+  <mono pageend="true">
+    <p></p>
+    <p>Tiên nhân vẫn im lặng</p>
+  </mono>
+  <se id="01-08扰乱心神杂音loop" looptimes="-1"></se>
+  <bg img="BGNeuron03" duration="3"></bg>
+  <mono chara="000" pageend="true">
+    <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>「     Ta         là         ai         ?      」</p>
+  </mono>
+  <mono pageend="true">
+    <p></p>
+    <p>Đầu óc nàng vẫn còn mơ hồ. [\s]</p>
+    <p>Nàng nhớ được một vài điều, nhưng đã quên mất nhiều hơn thế.</p>
+  </mono>
+  <mono chara="000" pageend="true">
+    <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>「     Đây         là         đâu         ?      」</p>
+  </mono>
+  <mono pageend="true">
+    <p></p>
+    <p>Những ký ức rời rạc không thể ghép lại thành đáp án nàng đang tìm kiếm.</p>
+  </mono>
+  <mono chara="000" pageend="true">
+    <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>「     …          Cái-          ?      」</p>
+  </mono>
+  <bgm id="千年之羽" looptimes="0"></bgm>
+  <se id="01-08扰乱心神杂音loop" looptimes="0"></se>
+  <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"></transition>
+  <bgm id="余烬"></bgm>
+  <cg img="CG_第一折_赤鸢沉睡end"></cg>
+  <mono pageend="true">
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>Nghĩ đến điều này, [\s]</p>
+    <p>những cảm xúc ngủ yên đã lâu bỗng trào dâng."</p>
+  </mono>
+  <se id="01-09心跳loop" looptimes="-1"></se>
+  <event action="hide_ui" duration="0.5"></event>
+  <motion action="shake" chara="-4" range="30" direction="default" duration="0.1" delay="0.1"></motion>
+  <mono>
+    <p></p>
+    <p>Bảy…</p>
+  </mono>
+  <delay t="0.2"></delay>
+  <event action="show_ui"></event>
+  <mono>
+    <p></p>
+    <p>Bảy người thân cận với nàng nhất.</p>
+  </mono>
+  <mono>
+    <p></p>
+    <p>Bảy thanh kiếm đã đồng hành cùng nàng lâu nhất.</p>
+  </mono>
+  <motion chara="-4" action="shake" duration="0.1" range="30" direction="default" looptimes="1"></motion>
+  <mono pageend="true" inline="true">
+    <p></p>
+    <p>Bảy người đó đã âm mưu dồn nàng vào đường cùng.[\s]</p>
+    <p></p>
+    <p>Bảy thanh kiếm đã giăng bẫy, giết chết nàng."</p>
+  </mono>
+  <se id="01-09心跳loop" looptimes="0"></se>
+  <transition mode="dissolve" in="1" stop="0.5" out="1" color="#000000"></transition>
+  <bg img="PureBlack"></bg>
+  <cg></cg>
+  <mono chara="000" pageend="true">
+    <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>「     ...Vì         cớ         gì         ?      」</p>
+  </mono>
+  <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"></transition>
+  <bg img="BGNeuron01"></bg>
+  <cg img="CG_第一折_赤鸢沉睡end"></cg>
+  <mono pageend="true" inline="true">
+    <p>Một dòng cảm xúc dâng trào trong lòng nàng,[\s]</p>
+    <p></p>
+    <p></p>
+    <p>có oán giận,[\s]</p>
+    <p>có nghi ngờ,[\s]</p>
+    <p>có cay đắng,[\s]</p>
+    <p>có phẫn nộ,[\s]</p>
+    <p></p>
+    <p></p>
+    <p>và cả nỗi buồn.</p>
+  </mono>
+  <mono chara="000">
+    <p></p>
+    <p></p>
+    <p>「 …Vì cớ gì? 」</p>
+  </mono>
+  <mono pageend="true">
+    <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>Không có đáp án nào cả, chỉ có nỗi khát khao tìm ra nó.</p>
+  </mono>
+  <event action="hide_ui" duration="3"></event>
+  <cg img="CG_第一折_赤鸢苏醒end" duration="3"></cg>
+  <delay t="3"></delay>
+  <event action="show_ui"></event>
+  <mono pageend="true">
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>…Tiên nhân quyết định chờ đợi.</p>
+  </mono>
+  <mono pageend="true">
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>Nàng đã chứng kiến ​​những năm tháng dường như vô tận.[\s]</p>
+    <p>Thời gian không còn nghĩa lý gì với nàng nữa.</p>
+  </mono>
+  <mono pageend="true" inline="true">
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>Nàng sẽ tiếp tục chờ đợi cho đến ngày cơ thể được chữa lành.[\s]</p>
+    <p></p>
+    <p>Rồi nàng sẽ đi tìm bảy người đó [\s]</p>
+    <p></p>
+    <p>và hỏi rõ nguyên do.</p>
+  </mono>
+  <mono>
+    <p>Một thôi thúc mạnh mẽ in sâu vào tiềm thức mơ hồ của nàng,[\s]</p>
+    <p></p>
+    <p>thúc giục, [\s]</p>
+    <p>dồn dập,[\s]</p>
+    <p> thay đổi nàng, [\s]</p>
+    <p></p>
+    <p>biến việc chờ đợi thành thói quen [\s]</p>
+    <p>và sự giày vò trở thành một phần tự nhiên của cuộc sống.</p>
+  </mono>
+  <mono pageend="true">
+    <p></p>
+    <p>Và rồi…</p>
+  </mono>
+  <transition mode="clock" in="2" stop="0.5" out="0" color="#000000"></transition>
+  <transition mode="fade" in="0" stop="0" out="2" color="#000000"></transition>
+  <cg></cg>
+  <mono>
+    <p>Đau[\s]</p>
+    <p></p>
+    <p>       Đau[\s]</p>
+    <p></p>
+    <p>              Đau[\s]</p>
+    <p></p>
+    <p>                     Đau[\s]</p>
+    <p></p>
+    <p>Sửa chữa không ngừng, đau khổ không dứt.</p>
+  </mono>
+  <mono pageend="true">
+    <p>Tiên nhân vẫn im lặng.</p>
+  </mono>
+  <transition in="1" stop="0.1" out="1" color="#000000" mode="dissolve"></transition>
+  <bg img="PureBlack"></bg>
+  <mono>
+    <p></p>
+    <p></p>
+    <p></p>
+    <p>Nàng đã chịu đựng được trong một thời gian dài, </p>
+    <p></p>
+  </mono>
+  <mono pageend="true">
+    <p>và nàng có thể tiếp tục chịu đựng thêm một thời gian dài nữa.</p>
+  </mono>
+  <bgm looptimes="0"></bgm>
+  <event action="hide_ui"></event>
+  <transition in="1" stop="0.5" out="1" color="#000000" mode="fade"></transition>
+  <bg img="Chapter01"></bg>
+  <delay t="2.5"></delay>
+  <se id="01-10标题试剑"></se>
+  <delay t="6"></delay>
+  <transition in="2" stop="3" out="0" color="#000000" mode="fade"></transition>
+  <event action="goto" to="01"></event>
+</scene>
